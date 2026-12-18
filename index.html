@@ -2,233 +2,486 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Aatish Ashok A | Portfolio</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aatish Ashok A — Final-year Computer Science & Engineering undergraduate, Software & Frontend Developer, and Community Builder from Pondicherry, India.">
+    <title>Aatish Ashok A | Software Developer &amp; Community Builder</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-    <div class="bg-animation">
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-    </div>
+    <nav class="navbar" aria-label="Primary Navigation">
+        <div class="nav-container">
+            <a href="#top" class="nav-logo">Aatish<span>.</span></a>
+            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#leadership">Leadership</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact" class="nav-cta">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
 
-    <div class="container">
-        <h1>Aatish Ashok A</h1>
-        <p>Computer Science Student | Aspiring Software Developer</p>
-    </div>
-</header>
-
-<section class="about-layout">
-  <div class="card about">
-    <h2>About Me</h2>
-    <p>I am currently pursuing a Degree in B.Tech Computer Science Engineering at Rajiv Gandhi  College of Engineering and Technology.<br>
-                I am passionate about software development, open-source technologies,
-                and building scalable solutions.<br> I actively participate in hackathons,
-                collaborative projects, and community-driven technical initiatives.</p>
-  </div>
-
-  <div class="card education">
-    <h2>Education</h2>
-    <h3>Bachelor of Technology in Computer Science Engineering</h3>
-    <p><a href="https://rgcet.edu.in/">Rajiv Gandhi  College of Engineering and Technology</a></p>
-    <p>2023-2027</p>
-  </div>
-
-  <div class="card leadership">
-    <h2>Leadership & Activities</h2>
-    <ul>
-        <li>Secretary – TUX GLUG (Linux & Open Source Community)</li>
-        <li>Class Representative</li>
-        <li>Team Leader – Smart India Hackathon (2024)</li>
-        <li>Conducted 5+ events in college</li>
-        <li>Designed posters and promotional materials for multiple events</li>
-        <li>Created logos currently used by two college clubs</li>
-
-</ul>
-  </div>
-</section>
-
-<!-- SKILLS -->
-<section>
-    <div class="container">
-        <h2>Technical Skills</h2>
-        <div class="skill-con">
-        <!-- Languages -->
-        <h3 class="sub-heading">Languages</h3>
-        <div class="skills-grid">
-
-            <div class="skill-item">
-                <img src="images/python.png" alt="Python">
-                <span class="tooltip">Python</span>
-            </div>
-
-            <div class="skill-item">
-                <img src="images/html.png" alt="HTML">
-                <span class="tooltip">HTML</span>
-            </div>
-
-            <div class="skill-item">
-                <img src="images/css.png" alt="CSS">
-                <span class="tooltip">CSS</span>
-            </div>
-
-            <div class="skill-item">
-                <img src="images/javascript.png" alt="JavaScript">
-                <span class="tooltip">JavaScript</span>
-            </div>
-
-            <div class="skill-item">
-                <img src="images/gdscript.png" alt="GDScript">
-                <span class="tooltip">GDScript</span>
-            </div>
-
+    <header id="top" class="hero">
+        <div class="bg-animation" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
         </div>
 
-        <!-- Tools -->
-        <h3 class="sub-heading">Tools & Technologies</h3>
-        <div class="skills-grid">
-
-            <div class="skill-item">
-                <img src="images/git.png" alt="Git">
-                <span class="tooltip">Git</span>
+        <div class="container hero-content">
+            <div class="hero-badge">
+                <span class="hero-badge-role">
+                    <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                    Final-Year CSE (2027)
+                </span>
+                <span class="hero-badge-divider" aria-hidden="true"></span>
+                <span class="hero-badge-location">
+                    <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                    Pondicherry, India
+                </span>
             </div>
+            <h1>Aatish Ashok A</h1>
+            <p class="hero-subtitle">Software &amp; Frontend Developer &middot; Community Builder</p>
+            <p class="hero-summary">
+                Combining hands-on software development experience with a proven track record in community building, event-led growth, and stakeholder coordination. Experienced in leading student tech initiatives, coordinating cross-functional teams, and shipping tools adopted by 100+ users.
+            </p>
 
-            <div class="skill-item">
-                <img src="images/github.png" alt="GitHub">
-                <span class="tooltip">GitHub</span>
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"/></svg>
+                    View Projects
+                </a>
+                <a href="#contact" class="btn btn-secondary">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                    Get in Touch
+                </a>
+                <a href="https://github.com/AatishAsh" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                    GitHub
+                    <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                </a>
+                <a href="https://www.linkedin.com/in/aatish-ashok/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                    LinkedIn
+                    <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                </a>
             </div>
-
-            <div class="skill-item">
-                <img src="images/vs.png" alt="VS Code">
-                <span class="tooltip">Visual Studio Code</span>
-            </div>
-
-        
         </div>
-        </div>
-    </div>
-</section>
+    </header>
 
-<!-- PROJECTS -->
-<section>
-    <div class="container">
-        <h2>Projects</h2>
-        <div class="project-wrapper">
-            <div class="project-grid">
-
-                <div class="project-card p1">
-                    <h3>2D Puzzle Platformer (ongoing)</h3>
-                    <p>
-                        Open-source 2D puzzle platformer built using GDScript.
-                        Focused on gameplay mechanics and level design.
-                    </p>
+    <main>
+        <!-- EXPERIENCE: 2-Column Split -->
+        <section id="experience" class="section section-wide reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">
+                        <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                        Career
+                    </span>
+                    <h2>Professional Experience</h2>
                 </div>
 
-                <div class="project-card p2">
-                    <h3>Comprehensive Travel Web Application – Smart India Hackathon</h3>
-                    <p>
-                        Smart India Hackathon project. Led team in designing
-                        a tourism promotion platform solution.
-                    </p>
-                </div>
-                <div class="project-card p3">
-                    <h3>Responsive Portfolio</h3>
-                    <p>
-                        You are looking at it right now
-                    </p>
+                <article class="exp-split">
+                    <div class="exp-meta">
+                        <span class="date-pill">04/2026 &ndash; Present</span>
+                        <h3>Software &amp; Frontend Developer Intern</h3>
+                        <p class="org-name">Shine Craft Technologies</p>
+                        <div class="tag-list">
+                            <span class="tag">React</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">RESTful APIs</span>
+                            <span class="tag">Flutter</span>
+                            <span class="tag">Dart</span>
+                            <span class="tag">Isar NoSQL</span>
+                        </div>
+                    </div>
+
+                    <div class="exp-details">
+                        <ul class="bullet-list">
+                            <li>Collaborated with a cross-functional team to build responsive React/JavaScript interfaces and integrate RESTful APIs for client web applications.</li>
+                            <li><strong>Offline-First CRM (Flutter, Dart, Isar):</strong> Delivered a production multi-platform CRM (Android, Windows, Linux) for an insurance/finance client featuring local NoSQL persistence, encrypted storage, PDF reporting, and zero-cloud P2P Wi-Fi synchronization.</li>
+                        </ul>
+                    </div>
+                </article>
             </div>
+        </section>
+
+        <!-- PROJECTS: Featured 2-Column + 2-Column Grid -->
+        <section id="projects" class="section section-wide reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">
+                        <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>
+                        Built &amp; Shipped
+                    </span>
+                    <h2>Key Projects</h2>
+                </div>
+
+                <div class="projects-bento">
+                    <article class="card project-card project-featured">
+                        <div class="project-featured-main">
+                            <div class="project-meta">
+                                <span class="date-pill">02/2026 &ndash; Present</span>
+                                <span class="impact-badge">100+ Active Users</span>
+                            </div>
+                            <h3>PU CGPA Calculator</h3>
+                            <p class="project-desc">
+                                Built and launched a full-stack academic tracking web app computing SGPA and CGPA across 8 semesters for CSE curricula, complete with role-based student and admin portals.
+                            </p>
+                        </div>
+                        <div class="project-featured-side">
+                            <p class="project-highlight">
+                                <strong>Growth &amp; Adoption:</strong> Driven organic campus adoption to 100+ active students by solving a real, recurring student pain point.
+                            </p>
+                            <div class="tag-list">
+                                <span class="tag">Python</span>
+                                <span class="tag">Flask</span>
+                                <span class="tag">Jinja2</span>
+                                <span class="tag">SQLite</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card project-card">
+                        <div class="project-meta">
+                            <span class="date-pill">07/2026 &ndash; 08/2026</span>
+                            <span class="impact-badge">Open Source</span>
+                        </div>
+                        <h3>OllamaLive (Portable Ollama USB)</h3>
+                        <p class="project-desc">
+                            Architected an open-source, zero-install portable LLM runtime allowing users to run local AI models directly from an exFAT USB drive across Linux and Windows without system-wide setup.
+                        </p>
+                        <p class="project-highlight">
+                            Lowered the barrier to entry for local AI experimentation through automated cross-platform launcher scripts.
+                        </p>
+                        <div class="tag-list">
+                            <span class="tag">Bash</span>
+                            <span class="tag">Windows Batch</span>
+                            <span class="tag">Ollama</span>
+                            <span class="tag">Linux</span>
+                            <span class="tag">exFAT</span>
+                        </div>
+                    </article>
+
+                    <article class="card project-card">
+                        <div class="project-meta">
+                            <span class="date-pill">01/2026 &ndash; 04/2026</span>
+                            <span class="impact-badge">Open Source Game</span>
+                        </div>
+                        <h3>Hues 'n Dash</h3>
+                        <p class="project-desc">
+                            Developed an open-source 2D puzzle-platformer featuring custom color-based mechanics, time-bound objectives, and enemy avoidance systems.
+                        </p>
+                        <div class="tag-list">
+                            <span class="tag">Godot Engine</span>
+                            <span class="tag">GDScript</span>
+                            <span class="tag">Git</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- LEADERSHIP & COMMUNITY: Structured Editorial List -->
+        <section id="leadership" class="section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">
+                        <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        Community &amp; Impact
+                    </span>
+                    <h2>Leadership &amp; Community</h2>
+                </div>
+
+                <div class="editorial-list">
+                    <article class="editorial-row">
+                        <div class="editorial-left">
+                            <span class="date-pill">2026 &ndash; Present</span>
+                            <h3>President</h3>
+                            <p class="org-name">Comfiesta (CSE Department Inter-College Symposium)</p>
+                        </div>
+                        <div class="editorial-right">
+                            <ul class="bullet-list">
+                                <li>Led cross-functional committees (design, media, technical, budget, and discipline) to plan, promote, and execute a department-level inter-college symposium.</li>
+                                <li>Managed end-to-end event operations, team alignment, and outreach strategies to drive student registrations and external participation.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="editorial-row">
+                        <div class="editorial-left">
+                            <span class="date-pill">2025 &ndash; Present</span>
+                            <h3>Secretary</h3>
+                            <p class="org-name">TUX GLUG (Student-Run GNU/Linux Users Group)</p>
+                        </div>
+                        <div class="editorial-right">
+                            <ul class="bullet-list">
+                                <li>Organized weekly hands-on technical sessions and workshops (including Git &amp; GitLab) to expand student adoption of open-source tools and practical engineering skills.</li>
+                                <li>Maintained the community website and coordinated event promotions, posters, and team workflows to sustain active peer engagement.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="editorial-row">
+                        <div class="editorial-left">
+                            <span class="date-pill">2024 &ndash; Present</span>
+                            <h3>Class Representative &amp; Intra-College Event Organizer</h3>
+                            <p class="org-name">Rajiv Gandhi College of Engineering and Technology</p>
+                        </div>
+                        <div class="editorial-right">
+                            <ul class="bullet-list">
+                                <li>Served as the primary liaison between students and faculty&mdash;gathering feedback, communicating updates clearly, and resolving academic and logistical bottlenecks.</li>
+                                <li>Planned, promoted, and executed four intra-college events (including a quiz and poster presentation), using targeted visual promotions to boost peer turnout and participation.</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS: Tighter Spacing, List + Icons -->
+        <section id="skills" class="section section-tight reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">
+                        <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></svg>
+                        Capabilities
+                    </span>
+                    <h2>Skills &amp; Toolkit</h2>
+                </div>
+
+                <div class="skills-list">
+                    <div class="skill-row">
+                        <h3 class="skill-row-title">
+                            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></svg>
+                            Technical &amp; Web
+                        </h3>
+                        <div class="tag-list">
+                            <span class="tag">React</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">Flask</span>
+                            <span class="tag">Flutter</span>
+                            <span class="tag">Dart</span>
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">RESTful APIs</span>
+                            <span class="tag">SQLite</span>
+                            <span class="tag">Isar (NoSQL)</span>
+                            <span class="tag">Git</span>
+                            <span class="tag">GitHub / GitLab</span>
+                            <span class="tag">Linux</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-row">
+                        <h3 class="skill-row-title">
+                            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></svg>
+                            AI &amp; Productivity
+                        </h3>
+                        <div class="tag-list">
+                            <span class="tag">Prompt Engineering</span>
+                            <span class="tag">Ollama</span>
+                            <span class="tag">Claude Code</span>
+                            <span class="tag">Antigravity CLI</span>
+                            <span class="tag">Cloud Computing</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-row">
+                        <h3 class="skill-row-title">
+                            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+                            Growth &amp; Leadership
+                        </h3>
+                        <div class="tag-list">
+                            <span class="tag">Community Building</span>
+                            <span class="tag">Event Management</span>
+                            <span class="tag">Stakeholder Coordination</span>
+                            <span class="tag">Outreach &amp; Promotion</span>
+                            <span class="tag">Cross-Functional Team Leadership</span>
+                            <span class="tag">Content &amp; Poster Design (Inkscape, GIMP)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION & CERTIFICATES: Tighter Spacing, 2-Column Mixed -->
+        <section id="education" class="section section-tight reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">
+                        <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                        Credentials
+                    </span>
+                    <h2>Education &amp; Certificates</h2>
+                </div>
+
+                <div class="edu-cert-grid">
+                    <article class="edu-block">
+                        <span class="card-kicker">Education</span>
+                        <h3>B.Tech in Computer Science &amp; Engineering</h3>
+                        <p class="org-name">
+                            <a href="https://rgcet.edu.in/" target="_blank" rel="noopener noreferrer">Rajiv Gandhi College of Engineering and Technology</a>
+                        </p>
+                        <p class="edu-meta">2024 &ndash; 2027 &middot; Pondicherry, India</p>
+                    </article>
+
+                    <article class="cert-block">
+                        <span class="card-kicker">Certificates</span>
+                        <ul class="cert-list">
+                            <li>
+                                <strong>Cloud Computing</strong>
+                                <span>NPTEL (Elite + Silver Certificate)</span>
+                            </li>
+                            <li>
+                                <strong>Foundations of Prompt Engineering</strong>
+                                <span>AWS Training &amp; Certification</span>
+                            </li>
+                            <li>
+                                <strong>Python for Data Science</strong>
+                                <span>NPTEL (Elite + Silver Certificate)</span>
+                            </li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT: Compact 1-Column + 3-Item Strip -->
+        <section id="contact" class="section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">
+                        <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+                        Get in Touch
+                    </span>
+                    <h2>Contact</h2>
+                </div>
+
+                <p class="contact-intro">
+                    Open to software engineering internships, frontend/full-stack opportunities, and open-source or community collaborations.
+                </p>
+
+                <div class="contact-grid">
+                    <div class="contact-item">
+                        <span class="contact-label">
+                            <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            Email
+                        </span>
+                        <div class="contact-value-row">
+                            <a href="mailto:aatishashok004@gmail.com">aatishashok004@gmail.com</a>
+                            <button type="button" class="copy-btn" data-copy="aatishashok004@gmail.com" aria-label="Copy email address">
+                                <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                                <span>Copy</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">
+                            <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                            GitHub
+                        </span>
+                        <a href="https://github.com/AatishAsh" target="_blank" rel="noopener noreferrer" class="icon-link">
+                            github.com/AatishAsh
+                            <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                        </a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">
+                            <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                            LinkedIn
+                        </span>
+                        <a href="https://www.linkedin.com/in/aatish-ashok/" target="_blank" rel="noopener noreferrer" class="icon-link">
+                            linkedin.com/in/aatish-ashok
+                            <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Aatish Ashok A &middot; Pondicherry, India</p>
+            <a href="#top" class="back-to-top icon-link">
+                Back to top
+                <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg>
+            </a>
         </div>
-        </div>
-    </div>
-</section>
-<section>
+    </footer>
 
+    <script>
+        // Mobile navigation toggle
+        const navToggle = document.querySelector('.nav-toggle');
+        const navLinks = document.querySelector('.nav-links');
 
-<!-- CERTIFICATIONS -->
-<section>
-    <div class="container">
-        <h2>Certifications</h2>
-        <div class="card">
-            <p><strong>NPTEL – Python for Data Science</strong></p>
-            <p>Silver Elite Certification</p>
-        </div>
-    </div>
-</section>
-<section>
+        navToggle.addEventListener('click', () => {
+            const isOpen = navLinks.classList.toggle('open');
+            navToggle.classList.toggle('open', isOpen);
+            navToggle.setAttribute('aria-expanded', String(isOpen));
+        });
 
-<div class="container">
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('open');
+                navToggle.classList.remove('open');
+                navToggle.setAttribute('aria-expanded', 'false');
+            });
+        });
 
-<h2>Contact</h2>
+        // Copy email helper
+        document.querySelectorAll('.copy-btn').forEach(btn => {
+            btn.addEventListener('click', async () => {
+                const value = btn.getAttribute('data-copy');
+                const label = btn.querySelector('span');
+                try {
+                    await navigator.clipboard.writeText(value);
+                    const original = label.textContent;
+                    label.textContent = 'Copied!';
+                    btn.classList.add('copied');
+                    setTimeout(() => {
+                        label.textContent = original;
+                        btn.classList.remove('copied');
+                    }, 1800);
+                } catch {
+                    window.location.href = `mailto:${value}`;
+                }
+            });
+        });
 
-<div class="card">
+        // Subtle scroll reveal with reduced-motion respect
+        const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const revealSections = document.querySelectorAll('.reveal');
 
-<p>Email: <a href="mailto:aatishashok004@gmail.com">aatishashok004@gmail.com</a></p>
+        if (!prefersReducedMotion && 'IntersectionObserver' in window) {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12 });
 
-<p>GitHub:  <a href="https://github.com/AatishAsh">github.com/AatishAsh</a></p> 
-
-<p>LinkedIn: <a href="https://www.linkedin.com/in/aatish-ashok/">linkedin.com/in/aatish-ashok</a></p>
-
-
-</div>
-
-</div>
-
-<script>
-    const track = document.querySelector('.project-grid');
-    let position = 0;
-    const speed = 0.4;
-    let animationFrame;
-    let isDuplicated = false;
-
-    function startAnimation() {
-        if (!isDuplicated) {
-            track.innerHTML += track.innerHTML;
-            isDuplicated = true;
-        }
-
-        function animate() {
-            position -= speed;
-
-            if (Math.abs(position) >= track.scrollWidth / 2) {
-                position = 0;
-            }
-
-            track.style.transform = `translateX(${position}px)`;
-
-            animationFrame = requestAnimationFrame(animate);
-        }
-
-        animate();
-    }
-
-    function stopAnimation() {
-        cancelAnimationFrame(animationFrame);
-        position = 0;
-        track.style.transform = "none";
-
-        if (isDuplicated) {
-            track.innerHTML = track.innerHTML.substring(0, track.innerHTML.length / 2);
-            isDuplicated = false;
-        }
-    }
-
-    function handleResize() {
-        if (window.innerWidth > 768) {
-            startAnimation();
+            revealSections.forEach(section => observer.observe(section));
         } else {
-            stopAnimation();
+            revealSections.forEach(section => section.classList.add('visible'));
         }
-    }
-
-    handleResize();
-    window.addEventListener("resize", handleResize);
-</script>
-
+    </script>
 </body>
 </html>
